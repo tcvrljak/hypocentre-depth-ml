@@ -1,6 +1,6 @@
 # Earthquake hypocentre depth in the broader Croatian Adriatic–Dinarides region
 
-Code, data and results for the paper "Random and Spatial Cross-Validation of Regression and Neural Network Models for Earthquake Hypocentre Depth in the Broader Croatian Adriatic–Dinarides Region" by Toni Čvrljak, Tomislav Malvić and Uroš Barudžija (University of Zagreb, Faculty of Mining, Geology and Petroleum Engineering).
+Code, data and results for the paper "Regression and Neural Network Modelling of Earthquake Hypocentre Depth in the Adriatic Carbonate Platform and Its Margin towards the Apulian Carbonate Platform" by Toni Čvrljak, Tomislav Malvić and Uroš Barudžija (University of Zagreb, Faculty of Mining, Geology and Petroleum Engineering).
 
 Hypocentre depth is predicted from epicentre coordinates, magnitude, year and month (encoded as sine and cosine) with four models: a mean baseline (DR), linear regression (LR), an RBF neural network (RBFNN) and a multilayer perceptron (MLP). The models are compared with random and spatial block (1° × 1°) five-fold cross-validation, each repeated five times. More details are in the paper.
 
