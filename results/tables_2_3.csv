@@ -1,0 +1,5 @@
+Model,random MAE (km),random MSE (km²),random RMSE (km),spatial MAE (km),spatial MSE (km²),spatial RMSE (km)
+Dummy baseline (mean),5.71 ± 0.47,620.63 ± 215.09,24.54 ± 4.39,5.83 ± 1.80,646.92 ± 639.76,21.30 ± 14.19
+Linear regression,7.05 ± 0.35,603.29 ± 203.11,24.21 ± 4.20,7.58 ± 1.52,646.94 ± 600.12,22.22 ± 12.63
+RBF neural network,6.87 ± 0.34,575.93 ± 187.94,23.68 ± 3.97,7.98 ± 2.39,660.23 ± 548.34,23.20 ± 11.28
+MLP neural network,5.44 ± 0.54,302.66 ± 168.74,16.93 ± 4.08,6.47 ± 2.59,361.25 ± 323.27,16.82 ± 9.02
