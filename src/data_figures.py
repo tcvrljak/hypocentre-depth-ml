@@ -66,7 +66,7 @@ axes[1].text(0.5, -0.20, "(b) Full depth range", transform=axes[1].transAxes,
 
 fig.tight_layout(rect=[0, 0.08, 1, 0.94])
 for ext in ["png", "pdf"]:
-    fig.savefig(FIGURES / f"fig3_depth_histogram.{ext}", dpi=300, bbox_inches="tight")
+    fig.savefig(FIGURES / f"fig3_depth_histogram.{ext}", dpi=600, bbox_inches="tight")
 plt.close(fig)
 
 
@@ -95,7 +95,7 @@ ax.legend(title="Magnitude", loc="lower left", frameon=True)
 
 fig.tight_layout()
 for ext in ["png", "pdf"]:
-    fig.savefig(FIGURES / f"fig4_epicentre_map.{ext}", dpi=300, bbox_inches="tight")
+    fig.savefig(FIGURES / f"fig4_epicentre_map.{ext}", dpi=600, bbox_inches="tight")
 plt.close(fig)
 
 print("\nDone.")
