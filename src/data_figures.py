@@ -58,7 +58,7 @@ axes[0].text(0.5, -0.20, "(a) Depths up to 60 km", transform=axes[0].transAxes,
 axes[1].hist(depth, bins=np.linspace(0, depth.max(), 70), edgecolor="black", linewidth=0.5)
 axes[1].set_yscale("log")
 axes[1].set_xlabel("Hypocentre depth (km)")
-axes[1].set_ylabel("Number of earthquakes — logarithmic scale")
+axes[1].set_ylabel("Number of earthquakes (log scale)")
 axes[1].set_xlim(0, depth.max())
 axes[1].grid(alpha=0.25)
 axes[1].text(0.5, -0.20, "(b) Full depth range", transform=axes[1].transAxes,
