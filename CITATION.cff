@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Earthquake hypocentre depth in the broader Croatian Adriatic–Dinarides region"
+type: software
+authors:
+  - family-names: "Čvrljak"
+    given-names: "Toni"
+    affiliation: "University of Zagreb, Faculty of Mining, Geology and Petroleum Engineering"
+    email: "toni.cvrljak@rgn.unizg.hr"
+repository-code: "https://github.com/tcvrljak/hypocentre-depth-ml"
+license: MIT
