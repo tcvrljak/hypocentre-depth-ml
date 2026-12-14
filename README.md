@@ -22,6 +22,8 @@ python src/hypocentre_depth_regression.py
 
 Depending on the hardware, the first script runs in a few seconds and the second in a few minutes. Tables are saved to `results/` and figures to `figures/` (PNG at 600 dpi and PDF). For reproducibility, use the package versions specified in `requirements.txt`. Results may vary slightly with other versions.
 
+To reproduce the sensitivity analysis in Appendix A, change `BLOCK_DEG` in `src/hypocentre_depth_regression.py` to 0.5, 0.75, 1.25 or 1.5 and run the script separately for each block size, keeping all other settings unchanged. The numerical results and p-values are saved in `results/tables_2_3.csv` and `results/ttest_corrected.csv`, respectively. Each run overwrites the regression output files in `results/` and `figures/`, so save the results before changing the block size. Restore `BLOCK_DEG = 1.0` and run the script again to reproduce the main analysis.
+
 ## Output
 
 | File | In the paper |
